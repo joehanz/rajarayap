@@ -47,7 +47,6 @@ openMenu=false;
 
 });
 
-
 /* =====================================================
 NAVBAR SCROLL EFFECT
 ===================================================== */
@@ -79,7 +78,6 @@ navbar.style.background=
 
 });
 
-
 /* =====================================================
 MODAL SYSTEM
 ===================================================== */
@@ -106,7 +104,6 @@ modal.style.display=
 
 }
 
-
 function closeModal(){
 
 let modal=
@@ -120,7 +117,6 @@ modal.style.display=
 'none';
 
 }
-
 
 /* =====================================================
 CLOSE MODAL OUTSIDE
@@ -143,7 +139,6 @@ closeModal();
 
 };
 
-
 /* =====================================================
 SIMPLE FADE
 ===================================================== */
@@ -155,7 +150,6 @@ function(){
 document.body.style.opacity='1';
 
 });
-
 
 /* =====================================================
 HOME PAGE NAVBAR CONTROL
@@ -194,19 +188,7 @@ if (document.getElementById('antiWarn')) return;
 var d = document.createElement('div');
 d.id = 'antiWarn';
 d.innerHTML = msg || '⚠️ Akses dibatasi. Aktivitas Anda tercatat.';
-d.style =         position:fixed;
-        top:0;left:0;
-        width:100%;height:100%;
-        background:rgba(0,0,0,.92);
-        color:#fff;
-        z-index:999999;
-        display:flex;
-        align-items:center;
-        justify-content:center;
-        text-align:center;
-        font-size:22px;
-        font-family:Arial,sans-serif;
-     ;
+d.style = `        position:fixed;         top:0;left:0;         width:100%;height:100%;         background:rgba(0,0,0,.92);         color:#fff;         z-index:999999;         display:flex;         align-items:center;         justify-content:center;         text-align:center;         font-size:22px;         font-family:Arial,sans-serif;      `;
 document.body.appendChild(d);
 
 setTimeout(function () {
@@ -254,16 +236,7 @@ console.log(t);
 DISABLE SELECT & DRAG
 =============================== */
 var css = document.createElement('style');
-css.innerHTML =       body {
-        -webkit-user-select:none;
-        -moz-user-select:none;
-        -ms-user-select:none;
-        user-select:none;
-      }
-      img {
-        pointer-events:none;
-      }
-   ;
+css.innerHTML = `      body {         -webkit-user-select:none;         -moz-user-select:none;         -ms-user-select:none;         user-select:none;       }       img {         pointer-events:none;       }    `;
 document.head.appendChild(css);
 
 /* ===============================
@@ -271,14 +244,7 @@ WATERMARK HALUS
 =============================== */
 var wm = document.createElement('div');
 wm.innerHTML = '© tukarfollow.web.id';
-wm.style =       position:fixed;
-      bottom:6px;
-      right:8px;
-      opacity:.25;
-      font-size:11px;
-      z-index:9999;
-      pointer-events:none;
-   ;
+wm.style = `      position:fixed;       bottom:6px;       right:8px;       opacity:.25;       font-size:11px;       z-index:9999;       pointer-events:none;    `;
 document.body.appendChild(wm);
 
 })();
@@ -310,12 +276,11 @@ this.setAttribute(
 
 });
 
-
 /* =====================================================
 FORM ADMIN → SPREADSHEET
 ===================================================== */
 
-const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbzapZ2eOZ6js8EUxyaTgphq0EnVS7Yw66-aW30yuuDwG4bYQhQWJCHzLpTXkUOch1VN/exec";
+const WEB_APP_URL = "[https://script.google.com/macros/s/AKfycbzapZ2eOZ6js8EUxyaTgphq0EnVS7Yw66-aW30yuuDwG4bYQhQWJCHzLpTXkUOch1VN/exec](https://script.google.com/macros/s/AKfycbzapZ2eOZ6js8EUxyaTgphq0EnVS7Yw66-aW30yuuDwG4bYQhQWJCHzLpTXkUOch1VN/exec)";
 
 const descInput = document.getElementById("description"); // ganti dari description
 const charCounter = document.getElementById("charCount"); // ganti dari charCount
@@ -329,7 +294,6 @@ descInput.addEventListener("input", () => {
 charCounter.textContent = descInput.value.length + "/3000";
 });
 }
-
 
 // preview gambar
 if(imageInput && preview){
@@ -394,4 +358,5 @@ alert("Gagal kirim data: " + err);
 };
 reader.readAsDataURL(image);
 });
+
 }
